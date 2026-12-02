@@ -222,7 +222,7 @@ else:
     ins_colors = None
 
 draw_phase_boundary(axins, boundary, colors=ins_colors, marker='+', ms=2, lw=0.8,
-                    labeler=lambda tr: r"$Q=1/2$ $L$=%s" % fmt_val(dict(tr)['L']))
+                    labeler=lambda tr: r"$\xi =1/2$ r.l.u. $L$=%s" % fmt_val(dict(tr)['L']))
 
 # Overlay the run14, L=18 boundary in red for comparison with the run13 ramp.
 _p14 = argparse.ArgumentParser()
@@ -233,7 +233,7 @@ args14 = _p14.parse_args(
 boundary14 = phase_boundary(args14, 0.003)
 draw_phase_boundary(axins, boundary14,
                     colors={tr: 'red' for tr in boundary14}, marker='o', ms=1, lw=0.8,
-                    labeler=lambda tr: r"$Q=1/9$ $L$=18")
+                    labeler=lambda tr: r"$\xi =1/9$ r.l.u. $L$=18")
 
 axins.set_xlim(0, 0.13)
 axins.set_ylim(0,0.0105)

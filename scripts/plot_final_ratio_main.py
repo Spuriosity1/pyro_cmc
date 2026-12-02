@@ -119,7 +119,7 @@ ax_pg2.set_ylim(-0.00001, 0.0018)
 minor_ticks(ax_pg2, 1e-4, 'y')
 
 for a, l in zip([ax_pg1, ax_pg2], 'ab'):
-    label_subplot(fig, a, r"{\sffamily (%s)}" % l, "top right", fontsize=10)
+    label_subplot(fig, a, r"{(%s)}" % l, "top right", fontsize=10)
 
 # One colourbar spanning both panels.
 sm = mpl.cm.ScalarMappable(norm=cnorm, cmap=cmap)
